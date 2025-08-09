@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>likcha.co - Portfolio & Works</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #1a1a1a;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+    header {
+      background: url('header.jpg') center/cover no-repeat;
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+    }
+    header img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      border: 3px solid gold;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      font-family: 'Pacifico', cursive;
+      color: gold;
+    }
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.2rem;
+      font-style: italic;
+    }
+    nav {
+      background: #22160b;
+      display: flex;
+      justify-content: center;
+      padding: 0.7rem;
+      border-bottom: 2px solid gold;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: gold;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: orange;
+    }
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem;
+    }
+    h2 {
+      color: gold;
+      border-bottom: 3px solid orange;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+      margin-bottom: 1rem;
+    }
+    .intro, .contact, .reviews {
+      background: #22160b;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    }
+    .portfolio, .works, .template, .transaction {
+      display: none;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .portfolio img, .works img, .template img, .transaction img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+    .portfolio img:hover, .works img:hover, .template img:hover, .transaction img:hover {
+      transform: scale(1.03);
+    }
+    button {
+      background: gold;
+      color: black;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-bottom: 1rem;
+    }
+    button:hover {
+      background: orange;
+    }
+    footer {
+      background: #22160b;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      border-top: 2px solid gold;
+    }
+    textarea {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.5rem;
+      border-radius: 5px;
+      border: none;
+    }
+    #reviewsSection {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="C:\Users\KC\OneDrive\logo.jpg" alt="Likcha.co Logo" />
+    <h1>likcha.co</h1>
+    <p>Design • Art • Expression</p>
+  </header>  
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#works">Works</a>
+    <a href="#template">Template</a>
+    <a href="#transaction">Transaction</a>
+    <a href="#contact">Contact</a>
+    <a href="#reviews">Reviews</a>
+  </nav>  
+
+  <section id="about">
+    <div class="intro">
+      <h2>About Me</h2>
+      <p><em>Where ideas meet imagination — I transform concepts into visuals that speak louder than words.</em></p>
+      <p>I'm <strong>Kc P. Molina</strong> — a civil engineering student and creative designer who merges precision with passion, crafting designs that not only look good but tell your story.</p>
+    </div>
+  </section>  
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <button onclick="toggleSection('portfolioGrid')">Show Portfolio</button>
+    <div id="portfolioGrid" class="portfolio">
+      <img src="C:\Users\KC\OneDrive\p1.jpg" alt="Portfolio 1" />
+      <img src="C:\Users\KC\OneDrive\p2.jpg" />
+      <img src="C:\Users\KC\OneDrive\p3.jpg" />
+      <img src="C:\Users\KC\OneDrive\p4.jpg" />
+      <img src="C:\Users\KC\OneDrive\p5.jpg" />
+    </div>
+  </section>  
+
+  <section id="works">
+    <h2>Works</h2>
+    <button onclick="toggleSection('worksGrid')">Show Works</button>
+    <div id="worksGrid" class="works">
+      <img src="C:\Users\KC\OneDrive\work 1.jpg" alt="Work 1" />
+      <img src="C:\Users\KC\OneDrive\work 2.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 3.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 4.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 5.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 6.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 7.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 8.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 9.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 10.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 11.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 12.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 13.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 14.jpg" />
+      <img src="C:\Users\KC\OneDrive\work 15.jpg" />
+    </div>
+  </section>  
+
+  <section id="template">
+    <h2>Template</h2>
+    <button onclick="toggleSection('templateGrid')">Show Template</button>
+    <div id="templateGrid" class="template">
+      <img src="C:\Users\KC\OneDrive\te1-red.jpg" />
+      <img src="C:\Users\KC\OneDrive\te2-red.jpg" />
+      <img src="C:\Users\KC\OneDrive\te3-red.jpg" />
+      <img src="C:\Users\KC\OneDrive\te4-red.jpg" />
+      <img src="C:\Users\KC\OneDrive\te1-orange.jpg" />
+      <img src="C:\Users\KC\OneDrive\te2-orange.jpg" />
+      <img src="C:\Users\KC\OneDrive\te3-orange.jpg" />
+      <img src="C:\Users\KC\OneDrive\te4-orange.jpg" />
+      <img src="C:\Users\KC\OneDrive\te1-yellow.jpg" />
+      <img src="C:\Users\KC\OneDrive\te2-yellow.jpg" />
+      <img src="C:\Users\KC\OneDrive\te3-yellow.jpg" />
+      <img src="C:\Users\KC\OneDrive\te4-yellow.jpg" />
+      <img src="C:\Users\KC\OneDrive\te1-green.jpg" />
+      <img src="C:\Users\KC\OneDrive\te2-green.jpg" />
+      <img src="C:\Users\KC\OneDrive\te3-green.jpg" />
+      <img src="C:\Users\KC\OneDrive\te4-green.jpg" />
+    </div>
+  </section>  
+
+  <section id="transaction">
+    <h2>Transaction</h2>
+    <button onclick="toggleSection('transactionGrid')">Show Transaction</button>
+    <div id="transactionGrid" class="transaction">
+      <img src="C:\Users\KC\OneDrive\tr1.jpg" />
+      <img src="C:\Users\KC\OneDrive\tr2.jpg" />
+      <img src="C:\Users\KC\OnDrive\tr3.jpg" />
+    </div>
+  </section>  
+
+  <section id="contact" class="contact">
+    <h2>Contact Me for Commissions</h2>
+    <p>Email: <a href="mailto:likcha.co@gmail.com">likcha.co@gmail.com</a></p>
+    <p>Facebook Page: <a href="https://www.facebook.com/share/16sum3qbSD/" target="_blank">likcha.co</a></p>
+    <p>TikTok: <a href="https://tiktok.com/@likcha.co" target="_blank">@likcha.co</a></p>
+    <h3>If rush, message me here:</h3>
+    <p>Facebook: <a href="https://www.facebook.com/share/1CP2mDfJQB/" target="_blank">Kc P. Molina</a></p>
+    <p>Instagram: <a href="https://www.instagram.com/kyz.mln?igsh=dXJsYnIzNzluanFw" target="_blank">@kyz.mln</a></p>
+  </section>  
+
+  <section id="reviews">
+    <h2>Reviews</h2>
+    <button onclick="toggleSection('reviewsSection')">Show Reviews</button>
+    <div id="reviewsSection" class="reviews">
+      <form onsubmit="submitReview(event)">
+        <textarea id="reviewText" rows="4" placeholder="Write your comment here..."></textarea>
+        <br>
+        <button type="submit">Submit Review</button>
+      </form>
+      <div id="reviewList"></div>
+    </div>
+  </section>  
+
+  <footer>
+    <p>&copy; 2025 likcha.co | Designed by Kc P. Molina</p>
+  </footer>  
+
+  <script>
+    function toggleSection(id) {
+      const section = document.getElementById(id);
+      const isGrid = section.classList.contains('portfolio') || 
+                     section.classList.contains('works') || 
+                     section.classList.contains('template') || 
+                     section.classList.contains('transaction');
+      section.style.display = section.style.display === 'grid' || section.style.display === 'block'
+        ? 'none'
+        : isGrid ? 'grid' : 'block';
+    }
+    function submitReview(e) {
+      e.preventDefault();
+      const text = document.getElementById('reviewText').value.trim();
+      if (text) {
+        const reviewList = document.getElementById('reviewList');
+        const review = document.createElement('p');
+        review.textContent = text;
+        reviewList.appendChild(review);
+        document.getElementById('reviewText').value = '';
+      }
+    }
+  </script>
+</body>
+</html>
